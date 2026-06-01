@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cineglow/static/css/main.653e1571.css",
+    "main.js": "/cineglow/static/js/main.a66df98f.js",
+    "static/js/453.3cc6f0d8.chunk.js": "/cineglow/static/js/453.3cc6f0d8.chunk.js",
+    "index.html": "/cineglow/index.html",
+    "main.653e1571.css.map": "/cineglow/static/css/main.653e1571.css.map",
+    "main.a66df98f.js.map": "/cineglow/static/js/main.a66df98f.js.map",
+    "453.3cc6f0d8.chunk.js.map": "/cineglow/static/js/453.3cc6f0d8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.653e1571.css",
+    "static/js/main.a66df98f.js"
+  ]
+}
